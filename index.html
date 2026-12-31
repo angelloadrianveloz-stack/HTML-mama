@@ -269,14 +269,15 @@
     </footer>
   </div>
 </<audio id="musica-mama" src="./musica.mp3" loop preload="auto"></audio>
-<button id="btn-musica" type="button" onclick="toggleMusica()">Reproducir música 🐼🤍</button>
+<button id="btn-musica" type="button" onclick="toggleMusica()" style="display:block;margin:20px auto;padding:12px 22px;border:0;border-radius:999px;background:#e11d48;color:#fff;font-size:16px;font-weight:600;cursor:pointer;">Reproducir música 🐼🤍</button>
 
 <script>
   function toggleMusica() {
     const audio = document.getElementById("musica-mama");
     const btn = document.getElementById("btn-musica");
+    if (!audio || !btn) return;
     if (audio.paused) {
-      audio.play();
+      audio.play().catch(() => {});
       btn.textContent = "Pausar música 🐼🤍";
     } else {
       audio.pause();
