@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Ti, Mamita 🐼🤍</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --card: #ffffff;
+      --text: #3b1d2a;
+      --red: #e11d48;
+      --pink: #f472b6;
+      --soft-pink: #fce7f3;
+      --soft: #9d174d;
+      --border: #fbcfe8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 48px 36px 64px;
+      overflow-x: hidden;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    /* Listones rosa y rojos en los 4 lados */
+    .ribbon-top,
+    .ribbon-bottom {
+      position: fixed;
+      left: 0;
+      width: 100%;
+      height: 18px;
+      background: repeating-linear-gradient(
+        -45deg,
+        #e11d48 0px,
+        #e11d48 24px,
+        #f472b6 24px,
+        #f472b6 48px,
+        #fda4af 48px,
+        #fda4af 60px
+      );
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(225, 29, 72, 0.2);
+    }
+    .ribbon-top { top: 0; }
+    .ribbon-bottom { bottom: 0; }
+
+    .ribbon-left,
+    .ribbon-right {
+      position: fixed;
+      top: 0;
+      height: 100%;
+      width: 18px;
+      background: repeating-linear-gradient(
+        45deg,
+        #e11d48 0px,
+        #e11d48 24px,
+        #f472b6 24px,
+        #f472b6 48px,
+        #fda4af 48px,
+        #fda4af 60px
+      );
+      z-index: 99;
+      box-shadow: 2px 0 8px rgba(225, 29, 72, 0.2);
+    }
+    .ribbon-left { left: 0; }
+    .ribbon-right { right: 0; }
+
+    /* Moños en las esquinas superiores */
+    .bow {
+      position: fixed;
+      top: 10px;
+      font-size: 1.8rem;
+      z-index: 101;
+      filter: drop-shadow(0 2px 4px rgba(225, 29, 72, 0.3));
+    }
+    .bow-left { left: 14px; }
+    .bow-right { right: 14px; }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: var(--card);
+      border: 2px solid var(--pink);
+      border-radius: 28px;
+      padding: 36px 26px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(225, 29, 72, 0.1);
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      color: var(--red);
+      margin-bottom: 10px;
+    }
+    .emojis-bar {
+      font-size: 1.35rem;
+      letter-spacing: 3px;
+      margin: 10px 0 16px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--soft-pink);
+      color: var(--soft);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--pink);
+    }
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(157, 23, 77, 0.06);
+    }
+    .card h2 {
+      color: var(--red);
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card p {
+      margin-bottom: 14px;
+      font-size: 1.05rem;
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .quote-box {
+      background: #fff1f2;
+      border-left: 5px solid var(--red);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-top: 12px;
+      font-style: italic;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      padding: 24px;
+      background: var(--card);
+      border-radius: 24px;
+      border: 2px solid var(--pink);
+      box-shadow: 0 8px 24px rgba(225, 29, 72, 0.08);
+    }
+    .footer .big-love {
+      font-size: 1.6rem;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 40px 26px 56px; }
+      .ribbon-top, .ribbon-bottom { height: 14px; }
+      .ribbon-left, .ribbon-right { width: 14px; }
+      .bow { font-size: 1.4rem; top: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon-top"></div>
+  <div class="ribbon-bottom"></div>
+  <div class="ribbon-left"></div>
+  <div class="ribbon-right"></div>
+  <div class="bow bow-left">🎀</div>
+  <div class="bow bow-right">🎀</div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="emojis-bar">🐼🤍 ❤️ 💖 💕 💓 💗 💘 💝 💞 💟 ❣️ ❤️‍🔥 🫶 🥰 😘 😍 🫂 🧸</div>
+      <h1>Para Ti, Mamita Hermosa 🐼🤍</h1>
+      <p>31 de diciembre de 2026 — Cerrando el año con todo mi amor y gratitud 🌹✨</p>
+      <div class="emojis-bar">❤️‍🩹 🩷 🧡 💛 💚 💙 💜 🤎 🖤 🤍 🐼 🫶 💖</div>
+      <span class="badge">Con todo el corazón de tu hijo Ángel 🐼🤍</span>
+    </header>
+
+    <section class="card">
+      <h2>🌅 Buenos Días y Cierre de Año 🐼🤍</h2>
+      <p>
+        ¡Buenos días, mamita linda! 🐼🤍 ¿Cómo estás, cómo amaneciste, cómo pasaste el fin de semana y cómo te sientes?
+        Hoy 31 de diciembre cerramos el año, mamita, y quiero que sepas que te amo mucho, mucho. 🫂🤍 Te mando un abrazo
+        bien grande, espero que todo te vaya muy bien, que cumplas todo lo que te propongas y recuerda que aquí tienes
+        un hombro en el cual apoyarte. 🧸🐼🤍
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>🏅 Gratitud, Perdón y Homenaje 💖🤍</h2>
+      <p>
+        Gracias, mamá, gracias por todo lo que hiciste y sigues haciendo por mí. ❤️‍🔥 Gracias por siempre poder,
+        gracias por siempre estar. Sé que todo lo que me decías de pequeño no lo hacías para fastidiarme, solo que hasta
+        hoy lo entiendo. 💕
+      </p>
+      <p>
+        Y perdóname. Perdóname por todas las veces que te he hecho sentir mal con mis palabras y por cómo te he hecho
+        sentir con mis acciones. 💔🤍 Sé que nadie te enseñó a ser madre. Gracias por no dejarme salir cuando veías
+        que había peligro y por todas las vergüenzas que creí haber pasado, que hoy agradezco como no te imaginas. 🙏💖
+      </p>
+      <p>
+        Perdón por no ser la persona más expresiva como tú lo necesitas. Has hecho de mí una persona de bien; a ti te
+        dedico mis triunfos y mis medallas. 🥇🐼🤍 Feliz día a la mejor mamá del mundo. 👑💘
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>🌱 Promesas, Esfuerzo y Constancia 🫶✨</h2>
+      <p>
+        Mamá, aún no he podido darte nada de lo que mereces ni cumplir las promesas que tantas veces te hice. A veces
+        siento que ni siquiera he logrado ser el hijo que soñaste y eso me duele más de lo que imaginas. 🫂🩷
+      </p>
+      <p>
+        Pero quiero que sepas algo: estoy luchando, estoy esforzándome cada día por salir adelante, por convertirme en
+        alguien que te haga sentir orgullosa. No te prometo perfección, pero sí mi entrega, mi constancia y mi amor
+        eterno. 💝🐼🤍 Un día, mamá, todo este esfuerzo dará fruto y te recompensaré como siempre lo soñaste. 🌟💓
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>🏡 Amor Real, Refugio y Suelo Firme 🫂🤍</h2>
+      <p>
+        ¿Sabes algo, mamá? A veces me olvido de decirte cuánto te quiero. Me gana la rutina, el trabajo, la prisa y se
+        me escapan los gracias y los abrazos largos. 💗
+      </p>
+      <p>
+        Tú estuviste ahí cuando nadie más entendía, cuando yo mismo no me entendía, y lo disimulaste todo con una
+        sonrisa. Tu amor no fue perfecto: fue más que eso, fue real. Con errores, sí, pero lleno de intención, de
+        entrega y de fuerza. 💞🤍 Me enseñaste que amar es quedarse, aunque uno esté cansado. Si hoy puedo pararme
+        firme es porque tú fuiste el suelo cuando todo se me caía. 🐼🫶
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>💌 Lo Que Aprendí al Crecer ❤️‍🔥🐼</h2>
+      <p>
+        ¿Por qué me quieres tanto, mamá? A veces me hago esa pregunta porque, incluso cuando te contesto mal, cuando te
+        desobedezco o cuando mis palabras terminan lastimándote, tú sigues ahí. 💘 Eres la primera persona que pregunta
+        si estoy bien y la que sigue diciéndome que puedo lograrlo. 🥰
+      </p>
+      <p>
+        De pequeño pensaba solo en la comida, los cuidados o los regaños; al crecer entendí que detrás de cada comida
+        había tiempo tuyo, detrás de cada noche sin dormir había preocupación, detrás de cada «ten cuidado» había miedo
+        y detrás de cada regaño había amor. 🧡💛💚💙💜
+      </p>
+      <p>
+        Antes tenías miedo de verme crecer; ahora soy yo quien tiene miedo de verte crecer a ti, de ver que tus manos
+        se cansan y que también necesitas que alguien te cuide. 🤎🖤🤍 Fuiste mi refugio y hubo momentos en que fuiste
+        madre y padre al mismo tiempo. 🫂🐼
+      </p>
+      <div class="quote-box">
+        «Si algún día llegas a preguntarte si todo lo que hiciste valió la pena, mírame, porque yo soy una parte de la
+        respuesta. Algún día quiero ser yo quien te cuide. Te amo, mamá.» 💓💖💝🐼🤍
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Mamita, mira la hora en que vengo saliendo, pero aquí sigo pensando en ti. Que descanses bien y que este nuevo
+        año nos traiga paz, salud y unión. 🧸🐼🤍
+      </p>
+      <div class="big-love">❤️ 💖 💕 💓 💗 💘 💝 💞 💟 ❣️ ❤️‍🔥 🫶 🐼 🤍 🥰 😘 😍</div>
+    </footer>
+  </div>
+</body>
+</html>
